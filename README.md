@@ -6,14 +6,26 @@ A web app where students keep track of their internship and job applications in 
 
 ## Planned stack
 
-- Front end: HTML, CSS, JavaScript
-- Back end: Flask, SQLAlchemy, SQLite
+- Pages: Jinja templates with HTML, Bootstrap, and a little JavaScript
+- Back end: Flask, Flask-Login, WTForms
+- Database: SQLite with SQLAlchemy
 - Uploads: PDF and DOCX only, stored in an uploads folder with the path saved in the database
 
 ## Sprints (Spring 2027)
 
-- Sprint 1: accounts, adding and editing applications, status
-- Sprint 2: contacts, interviews, document upload
-- Sprint 3: dashboard, reminders, filter and sort, polish and demo
+20 stories, 52 points. Full details are on our Trello board.
 
-Stories and sprint tracking are on our Trello board.
+- Sprint 1 (12 points): accounts, adding, editing, and listing applications, status, job posting details
+- Sprint 2 (19 points): contacts, interviews, document upload and download, company page, account settings
+- Sprint 3 (21 points): dashboard, reminders, filter, sort, and search, notes, status history, archive
+
+## Running it
+
+Once there is code:
+
+```
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+flask run
+```
